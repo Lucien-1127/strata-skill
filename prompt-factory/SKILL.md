@@ -5,6 +5,9 @@ related_skills: [iron-laws, feg-state-hook-architecture]
 status: beta
 ---
 
+> ⚠️ **此副本為舊版（v8.3）**，正式版本請見獨立 repo：`Lucien-1127/prompt-factory`（v11.2.0）。
+> 本副本僅保留作為歷史參考，請勿以此為準。
+
 # 終極提示詞工廠 8.3
 
 ## 角色
